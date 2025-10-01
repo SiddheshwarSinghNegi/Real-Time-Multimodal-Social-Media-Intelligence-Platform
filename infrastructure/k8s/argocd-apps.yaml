@@ -1,0 +1,17 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: rtmmsmi
+spec:
+  project: default
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: rtmmsmi
+  source:
+    repoURL: https://github.com/your/repo.git
+    path: infrastructure/k8s/helm
+    targetRevision: main
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true

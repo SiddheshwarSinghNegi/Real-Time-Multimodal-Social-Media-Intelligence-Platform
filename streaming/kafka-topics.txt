@@ -1,0 +1,3 @@
+user_activity
+moderation_alerts
+recommendation_events
